@@ -1,0 +1,15 @@
+export enum Geometry {
+  x = '10',
+  y = '20',
+  z = '30',
+  endX = '11',
+  endY = '21',
+  endZ = '31',
+  normalX = '210',
+  normalY = '220',
+  normalZ = '230',
+  scaleX = '41',
+  scaleY = '42',
+  scaleZ = '43',
+  rotationAngle = '50',
+}

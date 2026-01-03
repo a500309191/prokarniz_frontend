@@ -1,0 +1,32 @@
+export enum Root {
+  class = '0',
+  subclass = '100',
+  handle = '5',
+  ownerHandle = '330',
+  layer = '8',
+  xGroup = '102',
+  transparency = '440',
+}
+
+export enum XData {
+  string = '1000',
+  appName = '1001',
+  controlString = '1002',
+  layerName = '1003',
+  binaryData = '1004',
+  realX = '1011',
+  realY = '1021',
+  realZ = '1031',
+  wSpaceDisplacementX = '1012',
+  wSpaceDisplacementY = '1022',
+  wSpaceDisplacementZ = '1032',
+  wDirectionX = '1013',
+  wDirectionY = '1023',
+  wDirectionZ = '1033',
+  real = '1040',
+  distance = '1041',
+  scaleFactor = '1040',
+  integer = '1070',
+  long = '1071',
+  dbHandle = '1005',
+}
